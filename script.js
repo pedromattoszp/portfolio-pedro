@@ -1,45 +1,57 @@
-document.addEventListener("DOMContentLoaded", () => {
-    
-    // 1. Configuração do Observer para revelar os blocos na rolagem
-    const revealOptions = {
-        threshold: 0.1,
-        rootMargin: "0px 0px -50px 0px"
+// Progressive enhancement: the page remains readable without JavaScript.
+(() => {
+    const composition = document.querySelector('.lens-composition');
+    const description = document.querySelector('#lens-description');
+    const lensCopy = {
+        design: 'Clareza visual, identidade e interfaces pensadas para quem usa.',
+        development: 'Desenvolvimento web para transformar a intenção visual em uma solução funcional.',
+        automation: 'Google Workspace, Apps Script e AppSheet para conectar processos e reduzir tarefas manuais.'
     };
-
-    const revealObserver = new IntersectionObserver((entries, observer) => {
-        entries.forEach(entry => {
-            if (entry.isIntersecting) {
-                entry.target.classList.add("animate-active");
-                observer.unobserve(entry.target);
-            }
+    document.querySelectorAll('[data-lens]').forEach((button) => {
+        button.addEventListener('click', () => {
+            composition.dataset.activeLens = button.dataset.lens;
+            description.textContent = lensCopy[button.dataset.lens];
+            document.querySelectorAll('[data-lens]').forEach((control) => {
+                control.setAttribute('aria-pressed', String(control === button));
+            });
         });
-    }, revealOptions);
-
-    // Seleciona os elementos e aplica o observador
-    document.querySelectorAll(".fade-in, .slide-up").forEach(el => {
-        revealObserver.observe(el);
     });
 
-    // 2. Configuração do Observer específico para as Barras de Progresso
-    const progressOptions = {
-        threshold: 0.5 // Só anima a barra quando ela estiver bem visível
-    };
-
-    const progressObserver = new IntersectionObserver((entries, observer) => {
-        entries.forEach(entry => {
-            if (entry.isIntersecting) {
-                const bar = entry.target;
-                const targetWidth = bar.getAttribute("data-width");
-                // Aplica a largura final lida do HTML (acionando o CSS transition)
-                bar.style.width = targetWidth;
-                observer.unobserve(bar);
-            }
-        });
-    }, progressOptions);
-
-    // Aplica o observador em cada preenchimento de barra
-    document.querySelectorAll(".progress-fill").forEach(bar => {
-        progressObserver.observe(bar);
+    const dialog = document.querySelector('#project-dialog');
+    const openProject = document.querySelector('[data-open-project]');
+    document.querySelector('[data-close-dialog]').addEventListener('click', () => dialog.close());
+    openProject.addEventListener('click', () => {
+        if (typeof dialog.showModal !== 'function') {
+            window.open('img/drop.png', '_blank', 'noopener');
+            return;
+        }
+        dialog.showModal();
+        document.body.classList.add('dialog-is-open');
+    });
+    dialog.addEventListener('click', (event) => {
+        const bounds = dialog.getBoundingClientRect();
+        if (event.clientX < bounds.left || event.clientX > bounds.right || event.clientY < bounds.top || event.clientY > bounds.bottom) dialog.close();
+    });
+    dialog.addEventListener('close', () => {
+        document.body.classList.remove('dialog-is-open');
+        openProject.focus({ preventScroll: true });
     });
 
-});
+    // Mark the section in view without hijacking scrolling or moving focus.
+    if ('IntersectionObserver' in window) {
+        const links = [...document.querySelectorAll('nav a[href^="#"]')];
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach((entry) => {
+                if (!entry.isIntersecting) return;
+                links.forEach((link) => {
+                    if (link.getAttribute('href') === `#${entry.target.id}`) link.setAttribute('aria-current', 'location');
+                    else link.removeAttribute('aria-current');
+                });
+            });
+        }, { rootMargin: '-15% 0px -50% 0px', threshold: 0 });
+        links.forEach((link) => {
+            const section = document.querySelector(link.getAttribute('href'));
+            if (section) observer.observe(section);
+        });
+    }
+})();
