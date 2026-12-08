@@ -3,180 +3,208 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="theme-color" content="#eeeff2">
-    <meta name="description" content="Currículo digital de Pedro Mattos, analista de TI e desenvolvedor web. Sites, aplicações web, automações e integração de ferramentas. Experiência, projetos, formação e contato.">
-    <title>Pedro Mattos — Desenvolvimento web e automação</title>
+    <meta name="theme-color" content="#eceef0">
+    <meta name="description" content="Pedro Mattos, analista de TI em Osasco/SP. Automatizo processos com Apps Script e AppSheet, desenvolvo sites e cuido de ambientes Google Workspace.">
+    <title>Pedro Mattos — TI, automação e desenvolvimento web</title>
     <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,500;12..96,600;12..96,700&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wdth,wght@12..96,75..100,400..800&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
     <script src="script.js" defer></script>
 </head>
 <body>
     <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+
     <header class="site-header">
-        <div class="header-inner wrap">
+        <div class="wrap header-inner">
             <a class="wordmark" href="#inicio" aria-label="Pedro Mattos, início">
                 <svg class="brand-mark" viewBox="0 0 40 36" fill="none" aria-hidden="true"><path d="M4 29V7h10a8 8 0 0 1 0 16H4M22 29V14l7 8 7-8v15" stroke="currentColor" stroke-width="3.5" stroke-linejoin="round"/></svg>
-                <span>Pedro Mattos<span class="wordmark-caption">TI & desenvolvimento</span></span>
+                <span>Pedro Mattos</span>
             </a>
             <nav aria-label="Navegação principal">
                 <a href="#sobre">Sobre</a>
-                <a href="#percurso">Experiência</a>
+                <a href="#experiencia">Experiência</a>
                 <a href="#projetos">Projetos</a>
-                <a class="nav-contact" href="#contato">Contato <span aria-hidden="true">↗</span></a>
+                <a class="nav-contact" href="#contato">Contato</a>
             </nav>
         </div>
     </header>
 
     <main id="conteudo">
+        <!-- ABERTURA: a frase principal e o fluxo de automação -->
         <section class="hero wrap" id="inicio" aria-labelledby="hero-title">
-            <div class="hero-intro"><span>Analista de TI e desenvolvedor web.</span><span class="location">Osasco, São Paulo</span></div>
-            <div class="hero-grid">
-                <div class="hero-copy">
-                    <h1 id="hero-title">Pedro Mattos</h1>
-                    <p class="hero-role">Desenvolvimento web<br>e automação.</p>
-                    <p>Construo sites, aplicações web e automações. Integro ferramentas e simplifico processos, com experiência em Google Workspace, suporte e infraestrutura.</p>
-                    <div class="hero-actions">
-                        <a class="button button-dark" href="#projetos">Ver projetos <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 4v16m-6-6 6 6 6-6" stroke="currentColor" stroke-width="1.5"/></svg></a>
-                        <a class="text-link" href="Currículo - Pedro Jansiski Mattos.pdf" download>Currículo PDF <span aria-hidden="true">↓</span></a>
-                        <a class="text-link" href="#contato">Contato <span aria-hidden="true">↗</span></a>
-                    </div>
-                </div>
-                <div class="lens-composition" data-active-lens="development">
-                    <div class="composition-note"><span class="note-dot" aria-hidden="true"></span>Desenvolvimento, processos e ferramentas</div>
-                    <div class="lens-art" aria-hidden="true">
-                        <div class="art-corner corner-a"></div><div class="art-corner corner-b"></div>
-                        <svg class="connection-art" viewBox="0 0 360 300" fill="none">
-                            <g class="art-guides" stroke="currentColor" stroke-opacity=".22"><path d="M0 150h360M180 0v300M45 15v270M315 15v270"/><circle cx="180" cy="150" r="120"/><circle cx="180" cy="150" r="74"/></g>
-                            <g class="art-form" stroke="currentColor" stroke-width="3"><rect x="46" y="46" width="268" height="184" rx="6"/><path d="M46 82h268"/><path d="M65 64h2m12 0h2m12 0h2" stroke-linecap="round" stroke-width="5"/></g>
-                            <g class="art-layout" fill="currentColor"><rect x="65" y="102" width="42" height="108" rx="2" opacity=".2"/><rect x="125" y="194" width="75" height="5" rx="2" opacity=".5"/><rect x="125" y="205" width="126" height="4" rx="2" opacity=".25"/></g>
-                            <g class="art-code" stroke="#edca68" stroke-width="4"><path d="m151 117-25 25 25 25m84-50 25 25-25 25m-32-58-19 67"/></g>
-                            <path class="art-route" d="M35 254h51v-112h188v112h51" stroke="#edca68" stroke-width="3" stroke-linejoin="round"/>
-                            <g fill="#edca68" class="art-nodes"><circle cx="35" cy="254" r="6"/><circle cx="180" cy="142" r="6"/><circle cx="325" cy="254" r="6"/></g>
-                        </svg>
-                        <span class="art-caption">Sites, aplicações e processos conectados</span>
-                    </div>
-                    <div class="lens-controls" role="group" aria-label="Explore minhas áreas de atuação em TI">
-                        <button type="button" data-lens="development" aria-pressed="true" aria-controls="lens-description">Web</button>
-                        <button type="button" data-lens="automation" aria-pressed="false" aria-controls="lens-description">Automação</button>
-                        <button type="button" data-lens="integration" aria-pressed="false" aria-controls="lens-description">Integrações</button>
-                    </div>
-                    <p class="lens-description" id="lens-description" aria-live="polite">Construção de sites e aplicações web com foco em funcionamento, clareza e usabilidade.</p>
+            <div class="hero-copy">
+                <p class="hero-name">Pedro Mattos, analista de TI em Osasco/SP</p>
+                <h1 id="hero-title">Eu transformo tarefas repetitivas de TI em processos que rodam sozinhos.</h1>
+                <p class="hero-lead">Automatizo com Apps Script e AppSheet, desenvolvo sites e cuido de ambientes Google Workspace. Hoje lidero a parte técnica de implantações para mais de 150 clientes.</p>
+                <div class="hero-actions">
+                    <a class="button" href="#projetos">Ver projetos</a>
+                    <a class="text-link" href="Currículo - Pedro Jansiski Mattos.pdf" download>Baixar currículo (PDF)</a>
                 </div>
             </div>
-            <div class="hero-foot"><span>Currículo digital de Pedro Jansiski Mattos.</span><a href="#percurso">Conheça minha experiência <span aria-hidden="true">↓</span></a></div>
+
+            <figure class="flow" data-mode="auto" aria-labelledby="flow-title">
+                <div class="flow-head">
+                    <p class="flow-title" id="flow-title">Novo cliente no Google Workspace</p>
+                    <div class="flow-switch" role="group" aria-label="Como o processo é feito" hidden>
+                        <button type="button" data-mode-btn="manual" aria-pressed="false">À mão</button>
+                        <button type="button" data-mode-btn="auto" aria-pressed="true">Automatizado</button>
+                    </div>
+                </div>
+                <ol class="flow-steps">
+                    <li class="is-done"><span class="step-state" aria-hidden="true"></span><span class="step-text">Dados do cliente chegam na planilha</span><span class="step-how" data-manual="copiar e colar" data-auto="formulário">formulário</span></li>
+                    <li class="is-done"><span class="step-state" aria-hidden="true"></span><span class="step-text">Domínio verificado com registro TXT</span><span class="step-how" data-manual="painel do DNS" data-auto="Apps Script">Apps Script</span></li>
+                    <li class="is-done"><span class="step-state" aria-hidden="true"></span><span class="step-text">Registros MX apontados para o Google</span><span class="step-how" data-manual="painel do DNS" data-auto="Apps Script">Apps Script</span></li>
+                    <li class="is-done"><span class="step-state" aria-hidden="true"></span><span class="step-text">Contas dos usuários criadas</span><span class="step-how" data-manual="uma por uma" data-auto="em lote">em lote</span></li>
+                    <li class="is-done"><span class="step-state" aria-hidden="true"></span><span class="step-text">Boas-vindas enviadas a cada usuário</span><span class="step-how" data-manual="e-mail manual" data-auto="modelo pronto">modelo pronto</span></li>
+                </ol>
+                <div class="flow-foot">
+                    <p class="flow-status" aria-live="polite">Cinco etapas, nenhuma digitação repetida.</p>
+                    <button type="button" class="flow-replay" data-replay hidden>Rodar de novo</button>
+                </div>
+                <p class="flow-note">Exemplo ilustrativo do tipo de processo que eu automatizo.</p>
+            </figure>
         </section>
 
-        <section class="about-section wrap" id="sobre" aria-labelledby="about-title">
-            <div class="about-portrait">
-                <div class="portrait-frame"><img src="img/foto-perfil.jpeg" alt="Retrato de Pedro Mattos" width="1024" height="1024" loading="lazy"></div>
-                <div class="portrait-caption"><span>Pedro Jansiski Mattos</span><span>Osasco / SP</span></div>
-            </div>
+        <!-- SOBRE -->
+        <section class="about wrap" id="sobre" aria-labelledby="about-title">
+            <img class="about-photo" src="img/foto-perfil.jpeg" alt="Retrato de Pedro Mattos" width="1024" height="1024" loading="lazy">
             <div class="about-copy">
-                <p class="section-kicker">Sobre mim e minha atuação</p>
-                <h2 id="about-title">Atuação em TI,<br>do site ao processo.</h2>
-                <p class="about-lead">Trabalho com desenvolvimento web, automação e administração de ferramentas de TI.</p>
-                <p>Minha experiência inclui suporte a ambientes corporativos, Google Workspace e infraestrutura, além de projetos web com WordPress e automações com Apps Script e AppSheet. Busco entender o problema e construir uma solução que facilite a operação.</p>
-                <p>Sou formado em Análise e Desenvolvimento de Sistemas. Minha formação em Design Gráfico complementa o trabalho técnico com atenção a interfaces e usabilidade.</p>
-                <a class="text-link" href="#conhecimentos">Conhecimentos e formação <span aria-hidden="true">↓</span></a>
+                <h2 id="about-title">Do chamado ao código.</h2>
+                <p class="about-lead">Comecei no suporte, resolvendo problema de e-mail, DNS e acesso. Foi ali que percebi quanta coisa se repete todo dia e poderia ser feita por um script.</p>
+                <p>Hoje uno as duas pontas: conheço a operação de TI por dentro e construo as ferramentas que a deixam mais simples, de uma automação em Apps Script a um app no AppSheet ou um site em WordPress.</p>
+                <p>Sou formado em Análise e Desenvolvimento de Sistemas e em Design Gráfico. O design aparece no cuidado com interfaces que as pessoas conseguem usar sem manual.</p>
             </div>
         </section>
 
-        <section class="experience-section wrap" id="percurso" aria-labelledby="experience-title">
-            <div class="section-heading">
-                <div><p class="section-kicker">Trajetória em tecnologia</p><h2 id="experience-title">Experiência<br>profissional.</h2></div>
-                <a class="text-link" href="Currículo - Pedro Jansiski Mattos.pdf" download>Currículo completo <span aria-hidden="true">↓</span></a>
+        <!-- EXPERIÊNCIA: linha do tempo real -->
+        <section class="experience wrap" id="experiencia" aria-labelledby="exp-title">
+            <div class="section-head">
+                <h2 id="exp-title">Experiência</h2>
+                <a class="text-link" href="Currículo - Pedro Jansiski Mattos.pdf" download>Currículo completo (PDF)</a>
             </div>
-            <div class="experience-list">
-                <article class="experience-item">
-                    <div class="experience-date">Jun. 2026 — atual<span class="current-marker">Atualmente</span></div>
-                    <div class="experience-role"><h3>Analista de TI</h3><p>Netrw Tecnologia</p></div>
-                    <div class="experience-description"><ul class="experience-activities">
-                        <li>Desenvolvimento de automações com Apps Script e AppSheet.</li>
-                        <li>Gestão de projetos web com WordPress e SEO.</li>
-                        <li>Liderança técnica na implantação do Google Workspace para mais de 150 clientes.</li>
-                        <li>Escalonamento técnico avançado.</li>
-                    </ul></div>
-                </article>
-                <article class="experience-item">
-                    <div class="experience-date">Mai. 2025 — mai. 2026</div>
-                    <div class="experience-role"><h3>Estagiário de TI</h3><p>Netrw Tecnologia</p></div>
-                    <div class="experience-description"><ul class="experience-activities">
-                        <li>Suporte especializado em Google Workspace e gestão de ambientes corporativos.</li>
-                        <li>Gestão de DNS, registros MX e TXT.</li>
-                        <li>Apoio em scripts de automação e infraestrutura.</li>
-                    </ul></div>
-                </article>
-                <article class="experience-item">
-                    <div class="experience-date">2022 — 2025</div>
-                    <div class="experience-role"><h3>Designer UX/UI</h3><p>Freelancer</p></div>
-                    <p class="experience-description">Criação de identidades visuais e interfaces, conectando design, usabilidade e experiência do usuário em diferentes projetos.</p>
-                </article>
-            </div>
+            <ol class="timeline">
+                <li class="is-current">
+                    <p class="when">jun. 2026 – hoje</p>
+                    <div class="what">
+                        <h3>Analista de TI <span>Netrw Tecnologia</span></h3>
+                        <ul>
+                            <li>Liderança técnica na implantação do Google Workspace para mais de 150 clientes.</li>
+                            <li>Automações com Apps Script e AppSheet.</li>
+                            <li>Gestão de projetos web com WordPress e SEO.</li>
+                            <li>Escalonamento técnico avançado.</li>
+                        </ul>
+                    </div>
+                </li>
+                <li>
+                    <p class="when">mai. 2025 – mai. 2026</p>
+                    <div class="what">
+                        <h3>Estagiário de TI <span>Netrw Tecnologia</span></h3>
+                        <ul>
+                            <li>Suporte especializado em Google Workspace e ambientes corporativos.</li>
+                            <li>Gestão de DNS, registros MX e TXT.</li>
+                            <li>Apoio em scripts de automação e infraestrutura.</li>
+                        </ul>
+                    </div>
+                </li>
+                <li>
+                    <p class="when">2022 – 2025</p>
+                    <div class="what">
+                        <h3>Designer UX/UI <span>Freelancer</span></h3>
+                        <ul>
+                            <li>Identidades visuais e interfaces para diferentes clientes, com foco em usabilidade.</li>
+                        </ul>
+                    </div>
+                </li>
+            </ol>
         </section>
 
-        <section class="work-section" id="projetos" aria-labelledby="work-title">
+        <!-- PROJETOS -->
+        <section class="projects" id="projetos" aria-labelledby="proj-title">
             <div class="wrap">
-                <div class="section-heading"><div><p class="section-kicker">Desenvolvimento na prática</p><h2 id="work-title">Projetos<br>selecionados.</h2></div><p>Um projeto paralelo e acesso<br>aos meus repositórios.</p></div>
+                <div class="section-head">
+                    <h2 id="proj-title">Projetos</h2>
+                    <a class="text-link" href="https://github.com/pedromattoszp" target="_blank" rel="noopener noreferrer">Ver tudo no GitHub<span class="sr-only"> (abre em nova aba)</span></a>
+                </div>
+
                 <article class="project">
-                    <div class="project-visual">
-                        <div class="project-image-label"><span>Drop Criativa</span><span>Desenvolvimento web</span></div>
-                        <button class="project-image-button" type="button" data-open-project aria-haspopup="dialog" aria-controls="project-dialog" aria-label="Ampliar imagem do site da Drop Criativa">
-                            <img src="img/drop.png" alt="Página inicial da Drop Criativa, com a apresentação do projeto de plataformas web e automações." width="1042" height="542" loading="lazy">
-                            <span class="image-expand"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M9 4H4v5m11-5h5v5M4 15v5h5m11-5v5h-5" stroke="currentColor" stroke-width="1.5"/></svg><span>Ampliar projeto</span></span>
-                        </button>
-                        <div class="project-image-footer"><span>Web & automação</span><span aria-hidden="true">↗</span></div>
-                    </div>
+                    <!-- Link funciona sem JS; em telas largas o script abre a imagem numa janela -->
+                    <a class="project-shot" href="img/drop.png" data-open-project>
+                        <img src="img/drop.png" alt="Página inicial da Drop Criativa" width="1042" height="542" loading="lazy">
+                        <span class="shot-hint">Ampliar imagem</span>
+                    </a>
                     <div class="project-info">
-                        <p class="project-type">Projeto paralelo</p>
-                        <h3>Drop <br>Criativa</h3>
-                        <p>A Drop Criativa é meu projeto paralelo voltado ao desenvolvimento de plataformas web e automações para empresas.</p>
-                        <dl class="project-facts">
-                            <div><dt>Foco do projeto</dt><dd>Reduzir tarefas manuais com soluções web e automações sob medida.</dd></div>
-                            <div><dt>Minha contribuição</dt><dd>Desenvolvimento web e automações.</dd></div>
+                        <h3>Drop Criativa</h3>
+                        <p>Meu projeto paralelo: sites e automações sob medida para empresas que querem parar de fazer à mão o que um sistema faz melhor.</p>
+                        <dl>
+                            <div><dt>Meu papel</dt><dd>Desenvolvimento web e automações</dd></div>
+                            <div><dt>Status</dt><dd>Em andamento</dd></div>
                         </dl>
-                        <a class="text-link" href="https://dropcriativa.com.br" target="_blank" rel="noopener noreferrer">Visitar o projeto <span aria-hidden="true">↗</span><span class="sr-only"> (abre em nova aba)</span></a>
-                        <details class="project-details"><summary>Escopo da minha atuação <span class="details-symbol" aria-hidden="true"></span></summary><div><p>Atuo no desenvolvimento de plataformas web e na criação de automações sob medida. O objetivo é reduzir tarefas manuais na operação das empresas.</p></div></details>
+                        <a class="text-link" href="https://dropcriativa.com.br" target="_blank" rel="noopener noreferrer">Visitar dropcriativa.com.br<span class="sr-only"> (abre em nova aba)</span></a>
                     </div>
                 </article>
-                <div class="github-row"><div><span class="github-symbol" aria-hidden="true">{&nbsp;}</span><p>Projetos e estudos no GitHub.<span>Explore meus códigos e repositórios.</span></p></div><a class="text-link" href="https://github.com/pedromattoszp" target="_blank" rel="noopener noreferrer">Explorar repositórios <span aria-hidden="true">↗</span><span class="sr-only"> (abre em nova aba)</span></a></div>
-            </div>
-        </section>
 
-        <section class="expertise-section" id="conhecimentos" aria-labelledby="expertise-title">
-            <div class="wrap expertise-layout">
-                <div><p class="section-kicker">Conhecimentos e ferramentas</p><h2 id="expertise-title">Conhecimentos<br>técnicos.</h2><p>Tecnologias presentes na minha<br>formação e experiência profissional.</p></div>
-                <div class="expertise-list">
-                    <div><h3>Desenvolvimento web</h3><p>HTML, CSS, JavaScript, React, Vue.js, Node.js, WordPress, SEO</p></div>
-                    <div><h3>Automação e integrações</h3><p>Google Apps Script, AppSheet</p></div>
-                    <div><h3>Backend e banco de dados</h3><p>Java, SQL, PostgreSQL, MySQL, SQL Server</p></div>
-                    <div><h3>Ferramentas de TI</h3><p>Google Workspace, DNS, infraestrutura, Git e GitHub</p></div>
-                    <div><h3>Interfaces e usabilidade</h3><p>UX/UI, Photoshop, Illustrator</p></div>
-                </div>
-            </div>
-            <div class="wrap education-layout">
-                <div><h2 id="education-title">Formação<br>acadêmica.</h2></div>
-                <div class="education-records" aria-labelledby="education-title">
-                    <div class="education">
-                        <div><span>2026</span><p>Análise e Desenvolvimento de Sistemas<small>Universidade Anhanguera</small></p></div>
-                        <div><span>2023</span><p>Design Gráfico<small>Universidade Nove de Julho</small></p></div>
-                    </div>
-                    <p class="language-note">Inglês em nível iniciante.</p>
-                    <a class="text-link" href="Currículo - Pedro Jansiski Mattos.pdf" download>Baixar currículo PDF <span aria-hidden="true">↓</span></a>
+                <!-- Espaço reservado: troque pelo próximo projeto real (ex.: app AppSheet de implantações) -->
+                <div class="project-next">
+                    <h3>Próximo estudo de caso</h3>
+                    <p>Estou documentando uma automação feita no dia a dia de TI. Enquanto isso, os estudos e experimentos estão no GitHub.</p>
+                    <a class="text-link" href="https://github.com/pedromattoszp" target="_blank" rel="noopener noreferrer">Abrir github.com/pedromattoszp<span class="sr-only"> (abre em nova aba)</span></a>
                 </div>
             </div>
         </section>
 
-        <section class="contact-section wrap" id="contato" aria-labelledby="contact-title">
-            <div class="contact-top"><p class="section-kicker">Oportunidades profissionais e projetos de tecnologia.</p><span>Sites, aplicações e automações</span></div>
-            <h2 id="contact-title">Vamos conversar<br>sobre TI?</h2>
-            <p class="contact-description">Para oportunidades em TI ou desenvolvimento de sites, aplicações web e automações, entre em contato.</p>
-            <div class="contact-bottom"><a class="contact-email" href="mailto:pedrojanmattos@gmail.com">pedrojanmattos@gmail.com <span aria-hidden="true">↗</span></a><div class="social-links"><a href="https://wa.me/5511930078837" target="_blank" rel="noopener noreferrer">WhatsApp <span aria-hidden="true">↗</span></a><a href="https://linkedin.com/in/pedrojmattos" target="_blank" rel="noopener noreferrer">LinkedIn <span aria-hidden="true">↗</span></a><a href="https://github.com/pedromattoszp" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a></div></div>
+        <!-- CONHECIMENTOS E FORMAÇÃO -->
+        <section class="skills wrap" id="conhecimentos" aria-labelledby="skills-title">
+            <div class="skills-col">
+                <h2 id="skills-title">Ferramentas</h2>
+                <dl class="stack">
+                    <div><dt>Web</dt><dd>HTML, CSS, JavaScript, React, Vue.js, Node.js, WordPress, SEO</dd></div>
+                    <div><dt>Automação</dt><dd>Google Apps Script, AppSheet</dd></div>
+                    <div><dt>Dados e back-end</dt><dd>Java, SQL, PostgreSQL, MySQL, SQL Server</dd></div>
+                    <div><dt>TI</dt><dd>Google Workspace, DNS, infraestrutura, Git e GitHub</dd></div>
+                    <div><dt>Design</dt><dd>UX/UI, Photoshop, Illustrator</dd></div>
+                </dl>
+            </div>
+            <div class="skills-col">
+                <h2>Formação</h2>
+                <dl class="stack">
+                    <div><dt>2026</dt><dd>Análise e Desenvolvimento de Sistemas <small>Universidade Anhanguera</small></dd></div>
+                    <div><dt>2023</dt><dd>Design Gráfico <small>Universidade Nove de Julho</small></dd></div>
+                    <div><dt>Idioma</dt><dd>Inglês básico</dd></div>
+                </dl>
+            </div>
+        </section>
+
+        <!-- CONTATO -->
+        <section class="contact" id="contato" aria-labelledby="contact-title">
+            <div class="wrap">
+                <h2 id="contact-title">Tem um processo que ainda é feito à mão?</h2>
+                <p>Me conta. Estou aberto a oportunidades em TI e a projetos de sites e automação.</p>
+                <a class="contact-email" href="mailto:pedrojanmattos@gmail.com">pedrojanmattos@gmail.com</a>
+                <ul class="contact-links">
+                    <li><a href="https://wa.me/5511930078837" target="_blank" rel="noopener noreferrer">WhatsApp</a></li>
+                    <li><a href="https://linkedin.com/in/pedrojmattos" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
+                    <li><a href="https://github.com/pedromattoszp" target="_blank" rel="noopener noreferrer">GitHub</a></li>
+                </ul>
+            </div>
         </section>
     </main>
-    <footer class="site-footer wrap"><p>Pedro Mattos <span>Desenvolvimento web e automação.</span></p><a href="#inicio">Voltar ao início <span aria-hidden="true">↑</span></a></footer>
-    <dialog class="project-dialog" id="project-dialog" aria-labelledby="dialog-title"><div class="dialog-heading"><div><h2 id="dialog-title">Drop Criativa</h2><p>Página inicial do estúdio</p></div><button class="dialog-close" type="button" data-close-dialog aria-label="Fechar imagem ampliada">Fechar <span aria-hidden="true">×</span></button></div><img src="img/drop.png" alt="Imagem ampliada da página inicial da Drop Criativa" width="1042" height="542"><a class="text-link" href="https://dropcriativa.com.br" target="_blank" rel="noopener noreferrer">Visitar o site completo <span aria-hidden="true">↗</span></a></dialog>
+
+    <footer class="site-footer wrap">
+        <p>Pedro Jansiski Mattos, 2026</p>
+        <a href="#inicio">Voltar ao início</a>
+    </footer>
+
+    <dialog class="project-dialog" id="project-dialog" aria-labelledby="dialog-title">
+        <!-- O conteúdo fica num div: assim só o clique no fundo escuro fecha a janela -->
+        <div class="dialog-body">
+            <div class="dialog-head">
+                <h2 id="dialog-title">Drop Criativa</h2>
+                <button type="button" data-close-dialog>Fechar</button>
+            </div>
+            <img src="img/drop.png" alt="Página inicial da Drop Criativa, ampliada" width="1042" height="542">
+        </div>
+    </dialog>
 </body>
 </html>
