@@ -1,6 +1,6 @@
-# Pedro Mattos — Entre forma e sistema
+# Pedro Mattos — Currículo digital em TI
 
-Portfólio estático em HTML, CSS e JavaScript. Não há dependências de aplicação, instalação de pacotes, build ou variáveis de ambiente obrigatórias. A configuração de hospedagem da Vercel permanece inalterada.
+Currículo digital estático em HTML, CSS e JavaScript, com foco em desenvolvimento web, automação e soluções de TI. Não há dependências de aplicação, instalação de pacotes, build ou variáveis de ambiente obrigatórias. A configuração de hospedagem da Vercel permanece inalterada.
 
 ## Executar localmente
 
@@ -24,7 +24,14 @@ As fontes Bricolage Grotesque e Manrope são carregadas pelo Google Fonts, com A
 
 ## Conteúdo e direção visual
 
-O conceito “Entre forma e sistema” conecta Design Gráfico, desenvolvimento e automação por meio de tipografia ampla, cinza mineral, azul cobalto e uma composição vetorial de formas conectadas. A Drop Criativa é o projeto documentado no repositório; as informações profissionais, os links e o currículo têm o conteúdo anterior como fonte. Não foram adicionados cases, resultados ou tecnologias de projeto sem comprovação.
+A identidade visual mantém cinza mineral, azul cobalto, Bricolage Grotesque, Manrope e o grid editorial. O conteúdo prioriza apresentação profissional, atuação em TI, experiência, projetos, conhecimentos técnicos, formação e contato. Design Gráfico aparece como formação complementar. A composição interativa representa aplicações e processos conectados.
+
+Cargos históricos, empresas, datas, contatos e o PDF original foram preservados. A Drop Criativa é o único projeto documentado no repositório e aparece como projeto paralelo, sem alegações de conclusão ou resultados não comprovados.
+
+## Informações para complementar
+
+- Drop Criativa: estágio atual, período, entregas concretas de Pedro, tecnologias e integrações utilizadas, resultados verificáveis e eventual repositório público.
+- Outros projetos: nome, problema, contribuição individual, tecnologias, estágio, links e imagens autorizadas. Não há dados suficientes no repositório para adicionar novos casos.
 
 ## Skill de design
 

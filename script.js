@@ -3,9 +3,9 @@
     const composition = document.querySelector('.lens-composition');
     const description = document.querySelector('#lens-description');
     const lensCopy = {
-        design: 'Clareza visual, identidade e interfaces pensadas para quem usa.',
-        development: 'Desenvolvimento web para transformar a intenção visual em uma solução funcional.',
-        automation: 'Google Workspace, Apps Script e AppSheet para conectar processos e reduzir tarefas manuais.'
+        development: 'Construção de sites e aplicações web com foco em funcionamento, clareza e usabilidade.',
+        automation: 'Automações com Apps Script e AppSheet para reduzir tarefas manuais e simplificar processos.',
+        integration: 'Administração do Google Workspace e integração de ferramentas para apoiar a operação.'
     };
     document.querySelectorAll('[data-lens]').forEach((button) => {
         button.addEventListener('click', () => {
@@ -49,6 +49,10 @@
                 });
             });
         }, { rootMargin: '-15% 0px -50% 0px', threshold: 0 });
+        // The introduction has no navigation item. Observing it clears the
+        // previous section marker when the visitor returns to the top.
+        const introduction = document.querySelector('#inicio');
+        if (introduction) observer.observe(introduction);
         links.forEach((link) => {
             const section = document.querySelector(link.getAttribute('href'));
             if (section) observer.observe(section);
